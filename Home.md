@@ -16,7 +16,7 @@ Welcome to the project social wiki!
 ## Installation dependence
 - [[Installation and Update Luajit|Installation and Update Luajit]]
 - [[FAQ|FAQ]]
-
+## Install Tengine
 ## Configuration
 - [[Box Overview|Box]]
 - [[Adding Apps|Add-Apps]]
