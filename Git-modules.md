@@ -38,7 +38,7 @@ Install
 ## Git memc-nginx-module
 
     cd /usr/local/src/nginx-modules
-    git clone --depth 1 https://github.com/agentzh/memc-nginx-module
+    git clone https://github.com/agentzh/memc-nginx-module
     
 Update memc-nginx-module
 
@@ -48,7 +48,7 @@ Update memc-nginx-module
 ## Git nginx-rtmp-module
 
     cd /usr/local/src/nginx-modules/
-    git clone --depth 1 https://github.com/arut/nginx-rtmp-module
+    git clone https://github.com/arut/nginx-rtmp-module
     
 Update nginx-rtmp-module
 
@@ -58,7 +58,7 @@ Update nginx-rtmp-module
 ## Git ngx_devel_kit
 
     cd /usr/local/src/nginx-modules
-    git clone --depth 1 https://github.com/simpl/ngx_devel_kit
+    git clone https://github.com/simpl/ngx_devel_kit
     
 Update ngx_devel_kit
 
@@ -68,7 +68,7 @@ Update ngx_devel_kit
 ## Git nginx-upload-progress-module
 
     cd /usr/local/src/nginx-modules
-    git clone --depth 1 https://github.com/masterzen/nginx-upload-progress-module
+    git clone https://github.com/masterzen/nginx-upload-progress-module
     
 Update nginx-upload-progress-module
 
@@ -78,7 +78,7 @@ Update nginx-upload-progress-module
 ## Git lua-nginx-module
 
     cd /usr/local/src/nginx-modules
-    git clone --depth 1 https://github.com/chaoslawful/lua-nginx-module
+    git clone https://github.com/chaoslawful/lua-nginx-module
     
 Update lua-nginx-module
 
@@ -90,11 +90,12 @@ Update lua-nginx-module
 https://github.com/pagespeed/ngx_pagespeed
 
     cd /usr/local/src/nginx-modules
-    git clone --depth 1  https://github.com/pagespeed/ngx_pagespeed
+    git clone  https://github.com/pagespeed/ngx_pagespeed
     
 Update ngx_pagespeed
 
     cd /usr/local/src/nginx-modules/ngx_pagespeed
     git pull
+
     wget https://dl.google.com/dl/page-speed/psol/1.7.30.3.tar.gz
     tar -xzvf 1.7.30.3.tar.gz # expands to psol/
