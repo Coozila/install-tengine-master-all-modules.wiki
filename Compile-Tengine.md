@@ -11,7 +11,7 @@ ngx_devel_kit
 
 ngx_pagespeed
 
-    cd /src/tengine
+    cd /usr/local/src/tengine-master/src/tengine
     ./configure \
     --prefix=/etc/nginx \
     --conf-path=/etc/nginx/nginx.conf \
