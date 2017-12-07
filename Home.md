@@ -18,6 +18,7 @@ Welcome to the project social wiki!
 - [[FAQ|FAQ]]
 ## Install Tengine
 - [[Git modules|Git modules]]
+- [[Compile Tengine]]
 ## Configuration
 - [[Box Overview|Box]]
 - [[Adding Apps|Add-Apps]]
