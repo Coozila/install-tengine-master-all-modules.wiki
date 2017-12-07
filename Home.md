@@ -14,7 +14,7 @@ Welcome to the project social wiki!
 ## Getting Started
 - [[Requirements|Requirements]]
 ##Installation dependence
-- [[Installation & Update Luajit|Installation & Update Luajit]]
+- [[Installation and Update Luajit|Installation and Update Luajit]]
 
 - [[FAQ|FAQ]]
 
