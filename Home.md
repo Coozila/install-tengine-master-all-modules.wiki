@@ -13,7 +13,9 @@ Welcome to the project social wiki!
 - [[Hashtags|Hashtags]]
 ## Getting Started
 - [[Requirements|Requirements]]
-- [[Installation|Installation]]
+##Installation dependence
+- [[Installation & Update Luajit|Installation & Update Luajit]]
+
 - [[FAQ|FAQ]]
 
 ## Configuration
