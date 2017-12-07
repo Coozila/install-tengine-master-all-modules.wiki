@@ -1,4 +1,4 @@
-## Create master tengine-master directory tengine-modules and nginx-modules
+## Create tengine-master directory, nginx-master directory, tengine-modules and nginx-modules
 
     mkdir /usr/local/src/tengine-master
     mkdir /usr/local/src/nginx-master
