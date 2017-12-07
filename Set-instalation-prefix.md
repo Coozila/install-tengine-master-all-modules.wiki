@@ -1,73 +1,115 @@
---prefix=PATH                      set installation prefix
-  --sbin-path=PATH                   set nginx binary pathname
-  --conf-path=PATH                   set nginx.conf pathname
-  --error-log-path=PATH              set error log pathname
-  --pid-path=PATH                    set nginx.pid pathname
-  --lock-path=PATH                   set nginx.lock pathname
+## Instalation option and prefix
+  `--prefix=PATH`                      set installation prefix
 
-  --user=USER                        set non-privileged user for
-                                     worker processes
-  --group=GROUP                      set non-privileged group for
-                                     worker processes
+  `--sbin-path=PATH`                   set nginx binary pathname
 
-  --build=NAME                       set build name
-  --builddir=DIR                     set build directory
+  `--conf-path=PATH`                   set nginx.conf pathname
 
-  --enable-mods-shared=all           enable all the modules to be shared
-  --enable-mods-static=all           enable all the modules to be static
+  `--error-log-path=PATH`              set error log pathname
 
-  --dso-path=DIR                     set dso default load path
-  --dso-tool-path=DIR                set dso_tool pathname
-  --dso-max-modules=*)               set max dso module(default is 256)
-  --includedir=DIR                   set C header files[PREFIX/include]
+  `--pid-path=PATH`                    set nginx.pid pathname
 
-  --with-rtsig_module                enable rtsig module
-  --with-select_module               enable select module
-  --without-select_module            disable select module
-  --with-poll_module                 enable poll module
-  --without-poll_module              disable poll module
+  `--lock-path=PATH`                   set nginx.lock pathname
 
-  --without-procs                    disable procs module
+  `--user=USER`                        set non-privileged user for worker processes
 
-  --with-threads                     enable thread pool support
+  `--group=GROUP`                      set non-privileged group for worker processes
 
-  --with-file-aio                    enable file AIO support
-  --with-ipv6                        enable IPv6 support
-  --with-force-exit                  enable force_exit support
+  `--build=NAME`                       set build name
 
-  --without-dso                      disable dso module load
+  `--builddir=DIR`                     set build directory
 
-  --with-http_v2_module              enable ngx_http_v2_module
-  --with-http_realip_module          enable ngx_http_realip_module
-  --with-http_addition_module        enable ngx_http_addition_filter_module
-  --with-http_xslt_module            enable ngx_http_xslt_filter_module
-  --with-http_image_filter_module    enable ngx_http_image_filter_module
-  --with-http_geoip_module           enable ngx_http_geoip_module
-  --with-http_sub_module             enable ngx_http_sub_filter_module
-  --with-http_dav_module             enable ngx_http_dav_module
-  --with-http_flv_module             enable ngx_http_flv_module
-  --with-http_slice_module           enable ngx_http_slice_module
-  --with-http_mp4_module             enable ngx_http_mp4_module
-  --with-http_gunzip_module          enable ngx_http_gunzip_module
-  --with-http_gzip_static_module     enable ngx_http_gzip_static_module
-  --with-http_auth_request_module    enable ngx_http_auth_request_module
-  --with-http_concat_module          enable ngx_http_concat_module
-  --with-http_random_index_module    enable ngx_http_random_index_module
-  --with-http_secure_link_module     enable ngx_http_secure_link_module
-  --with-http_degradation_module     enable ngx_http_degradation_module
-  --with-http_sysguard_module        enable ngx_http_sysguard_module
+  `--enable-mods-shared=all`           enable all the modules to be shared
 
-  --with-http_addition_module=shared enable ngx_http_addition_filter_module (shared)
-  --with-http_xslt_module=shared     enable ngx_http_xslt_filter_module (shared)
-  --with-http_image_filter_module=shared
-                                     enable ngx_http_image_filter_module (shared)
-  --with-http_geoip_module=shared    enable ngx_http_geoip_module
-  --with-http_sub_module=shared      enable ngx_http_sub_filter_module (shared)
-  --with-http_flv_module=shared      enable ngx_http_flv_module (shared)
-  --with-http_slice_module=shared    enable ngx_http_slice_module (shared)
-  --with-http_mp4_module=shared      enable ngx_http_mp4_module (shared)
-  --with-http_concat_module=shared   enable ngx_http_concat_module (shared)
-  --with-http_random_index_module=shared
+  `--enable-mods-static=all`           enable all the modules to be static
+
+  `--dso-path=DIR`                     set dso default load path
+
+  `--dso-tool-path=DIR`                set dso_tool pathname
+
+  `--dso-max-modules=*)`               set max dso module(default is 256)
+
+  `--includedir=DIR`                   set C header files[PREFIX/include]
+
+  `--with-rtsig_module`                enable rtsig module
+
+  `--with-select_module`               enable select module
+
+  `--without-select_module`            disable select module
+
+  `--with-poll_module`                 enable poll module
+
+  `--without-poll_module`              disable poll module
+
+  `--without-procs`                    disable procs module
+
+  `--with-threads`                     enable thread pool support
+
+  `--with-file-aio`                    enable file AIO support
+
+  `--with-ipv6`                        enable IPv6 support
+
+  `--with-force-exit`                  enable force_exit support
+
+  `--without-dso`                      disable dso module load
+
+  `--with-http_v2_module`              enable ngx_http_v2_module
+
+  `--with-http_realip_module`          enable ngx_http_realip_module
+
+  `--with-http_addition_module`        enable ngx_http_addition_filter_module
+
+  `--with-http_xslt_module`            enable ngx_http_xslt_filter_module
+
+  `--with-http_image_filter_module`    enable ngx_http_image_filter_module
+
+  `--with-http_geoip_module`           enable ngx_http_geoip_module
+
+  `--with-http_sub_module`             enable ngx_http_sub_filter_module
+
+  `--with-http_dav_module`             enable ngx_http_dav_module
+
+  `--with-http_flv_module`             enable ngx_http_flv_module
+
+  `--with-http_slice_module`           enable ngx_http_slice_module
+
+  `--with-http_mp4_module`             enable ngx_http_mp4_module
+
+  `--with-http_gunzip_module`          enable ngx_http_gunzip_module
+
+  `--with-http_gzip_static_module`     enable ngx_http_gzip_static_module
+
+  `--with-http_auth_request_module`    enable ngx_http_auth_request_module
+
+  `--with-http_concat_module`          enable ngx_http_concat_module
+
+  `--with-http_random_index_module`    enable ngx_http_random_index_module
+
+  `--with-http_secure_link_module`     enable ngx_http_secure_link_module
+
+  `--with-http_degradation_module`     enable ngx_http_degradation_module
+
+  `--with-http_sysguard_module`        enable ngx_http_sysguard_module
+
+  `--with-http_addition_module=shared` enable ngx_http_addition_filter_module (shared)
+
+  `--with-http_xslt_module=shared`     enable ngx_http_xslt_filter_module (shared)
+
+  `--with-http_image_filter_module=shared` enable ngx_http_image_filter_module (shared)
+
+  `--with-http_geoip_module=shared`    enable ngx_http_geoip_module
+
+  `--with-http_sub_module=shared`      enable ngx_http_sub_filter_module (shared)
+
+  `--with-http_flv_module=shared`      enable ngx_http_flv_module (shared)
+
+  `--with-http_slice_module=shared`    enable ngx_http_slice_module (shared)
+
+  `--with-http_mp4_module=shared`      enable ngx_http_mp4_module (shared)
+
+  `--with-http_concat_module=shared`   enable ngx_http_concat_module (shared)
+
+  `--with-http_random_index_module=shared`
                                      enable ngx_http_random_index_module (shared)
   --with-http_secure_link_module=shared
                                      enable ngx_http_secure_link_module (shared)
