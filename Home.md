@@ -17,6 +17,7 @@ Welcome to the project social wiki!
 - [[Installation and Update Luajit|Installation and Update Luajit]]
 - [[FAQ|FAQ]]
 ## Install Tengine
+- [[Git modules|Git modules]]
 ## Configuration
 - [[Box Overview|Box]]
 - [[Adding Apps|Add-Apps]]
