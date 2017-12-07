@@ -1,7 +1,6 @@
 ## Create tengine-master directory, nginx-master directory, tengine-modules and nginx-modules
 
     mkdir /usr/local/src/tengine-master
-    mkdir /usr/local/src/nginx-master
     mkdir /usr/local/src/tengine-modules
     mkdir /usr/local/src/nginx-modules
     
@@ -10,9 +9,9 @@
     cd /usr/local/src/tengine-master
     git clone https://github.com/alibaba/tengine.git
     
-Update nginx-master
+Update tengine-master
 
-    cd /usr/local/src/nginx-master/nginx
+    cd /usr/local/src/tengine-master/tengine
     git pull
 
 ## Download latest stable Luajit
