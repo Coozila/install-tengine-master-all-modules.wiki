@@ -19,6 +19,7 @@ Welcome to the project social wiki!
 ## Install Tengine
 - [[Git modules|Git modules]]
 - [[Compile Tengine]]
+- [[Set instalation prefix]]
 ## Configuration
 - [[Box Overview|Box]]
 - [[Adding Apps|Add-Apps]]
