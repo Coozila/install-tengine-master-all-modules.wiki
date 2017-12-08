@@ -16,4 +16,4 @@ Ubuntu or Debian
 
 `make`
 
-`$ sudo make install`
+`sudo make install`
