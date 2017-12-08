@@ -1,7 +1,7 @@
 # Download latest stable Luajit
 
     cd /usr/local/src
-    git clone http://luajit.org/git/luajit-2.0.git
+    git clone https://github.com/LuaJIT/LuaJIT.git
 
 ##  Update luajit
 
