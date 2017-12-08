@@ -18,7 +18,7 @@
     ln -sf luajit-2.0.5 /usr/local/bin/luajit
     export LUA_LIB=/usr/local/lib/
     export LUA_INC=/usr/local/include/luajit-2.0/
-    ln -s /usr/local/lib/libluajit-5.1.so.2.0.0 /usr/local/lib/liblua.so
+    ln -s /usr/local/lib/libluajit-5.1.so.2.0.5 /usr/local/lib/liblua.so
 
 
 # You need to separately download the pagespeed library:
