@@ -5,6 +5,7 @@ Ubuntu or Debian
 
 ## Building PSOL From Source
 `cd /usr/local/src`
+
 `wget http://ftp.gnu.org/gnu/binutils/binutils-2.25.tar.gz`
 
 `tar xvf binutils-2.25.tar.gz`
