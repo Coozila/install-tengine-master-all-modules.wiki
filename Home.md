@@ -15,6 +15,7 @@ Welcome to the project social wiki!
 - [[Requirements|Requirements]]
 ## Installation dependence
 - [[Installation and Update Luajit|Installation and Update Luajit]]
+- [[Pagespeed Library]]
 - [[FAQ|FAQ]]
 ## Install Tengine
 - [[Git modules|Git modules]]
