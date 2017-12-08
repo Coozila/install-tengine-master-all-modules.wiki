@@ -1,14 +1,14 @@
-## Download latest stable Luajit
+# Download latest stable Luajit
 
     cd /usr/local/src
     git clone http://luajit.org/git/luajit-2.0.git
 
-# Update luajit
+##  Update luajit
 
     cd luajit-2.0/
     git pull
 
-# Install
+## Install
 
     cd /usr/local/src/luajit-2.0/
     make
@@ -20,12 +20,12 @@
     ln -s /usr/local/lib/libluajit-5.1.so.2.0.0 /usr/local/lib/liblua.so
 
 
-## You need to separately download the pagespeed library:
+# You need to separately download the pagespeed library:
 Ubuntu or Debian
 
 `sudo apt-get install build-essential zlib1g-dev libpcre3 libpcre3-dev unzip uuid-dev`
 
-## Building PSOL From Source
+# Building PSOL From Source
 `cd /usr/local/src`
 
 `wget http://ftp.gnu.org/gnu/binutils/binutils-2.25.tar.gz`
