@@ -5,14 +5,15 @@
 
 ##  Update luajit
 
-    cd luajit-2.0/
+    cd LuaJIT
     git pull
 
 ## Install
 
-    cd /usr/local/src/luajit-2.0/
+    cd /usr/local/src/LuaJIT
     make
     make install
+
     lua
     ln -sf luajit-2.0.0-beta10 /usr/local/bin/luajit
     export LUA_LIB=/usr/local/lib/
