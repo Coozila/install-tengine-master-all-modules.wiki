@@ -11,6 +11,7 @@ ngx_devel_kit
 
 ngx_pagespeed
 
+Typing: `export PATH="/usr/bin:$PATH"` in the terminal before executing ./configure [...]
     cd /usr/local/src/tengine-master/tengine
     ./configure \
     --prefix=/etc/nginx \
