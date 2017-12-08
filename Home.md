@@ -13,7 +13,7 @@ Welcome to the project social wiki!
 - [[Hashtags|Hashtags]]
 ## Getting Started
 - [[Requirements|Requirements]]
-## Installation dependence
+- [[Installation dependence]]
 - [[Installation and Update Luajit|Installation and Update Luajit]]
 - [[Pagespeed Library]]
 - [[FAQ|FAQ]]
